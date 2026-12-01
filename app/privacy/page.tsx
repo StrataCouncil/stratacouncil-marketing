@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const EFFECTIVE_DATE = "September 29, 2026";
-const LAST_UPDATED = "November 11, 2026";
+const LAST_UPDATED = "December 1, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -198,8 +198,16 @@ export default function PrivacyPage() {
             <li>security events;</li>
             <li>AI usage and query counts;</li>
             <li>
-              the campaign tags on the link you first arrived by, if any (see
-              Section 11); and
+              when you create an account: your approximate location (city,
+              province or state, and country), worked out from your IP address,
+              and the type of device, operating system, and browser you use. We
+              keep the place names and the device type, not the IP address
+              itself;
+            </li>
+            <li>
+              the campaign tags on the link you first arrived by, if any, and
+              the website that first sent you to us and the page you first
+              landed on (see Section 11); and
             </li>
             <li>other technical information generated through use of the service.</li>
           </ul>
@@ -615,6 +623,16 @@ export default function PrivacyPage() {
             the link, not you, and we use them only to understand and improve
             our outreach. You can remove them at any time by clearing your
             browser&rsquo;s site data for stratacouncil.ca.
+          </p>
+          <p>
+            In the same way, your browser keeps the name of the website that
+            first sent you to us (for example, google.com; only the site, not
+            the page or what you searched for), if your browser shares it, and
+            the page you first landed on. If you sign up, these are kept with
+            your account. With the approximate location and device type
+            described in Section 1, they are seen only by our platform staff,
+            to understand where new users come from, and are deleted with your
+            account.
           </p>
           <p>We do not use advertising cookies to track users across unrelated websites.</p>
           <p>

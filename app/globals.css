@@ -4107,7 +4107,7 @@ html {
 }
 
 /* The three tools: rows divided by thin rules, each an illustrated laptop
-   on one side and the words on the other, with a rule between them. */
+   on one side and the words on the other (no rule between them since 2026-12-02). */
 .tools {
   border-top: 1px solid var(--line);
 }
@@ -4126,25 +4126,12 @@ html {
   border-top: 1px solid var(--line);
 }
 
-.tool::after {
-  content: "";
-  position: absolute;
-  top: 64px;
-  bottom: 64px;
-  left: calc(60% + 6px);
-  border-left: 1px solid var(--line);
-}
-
 .tool--flip {
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
 }
 
 .tool--flip .device {
   order: 2;
-}
-
-.tool--flip::after {
-  left: calc(40% - 6px);
 }
 
 /* Each laptop runs out to the edge of the page on its side. */
@@ -4212,9 +4199,6 @@ html {
   .tool .device,
   .tool--flip .device {
     margin: 0 -24px;
-  }
-  .tool::after {
-    display: none;
   }
   .tools__note {
     text-align: left;
@@ -4398,11 +4382,6 @@ html {
   border-top-color: #e6d9c6;
 }
 
-/* The rule between a laptop and its words is a thin clay line. */
-.tool::after {
-  border-left-color: rgba(180, 96, 47, 0.55);
-}
-
 .tool__text {
   gap: 0.85rem;
 }
@@ -4465,16 +4444,6 @@ html {
 
 .tool--flip {
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-}
-
-.tool::after {
-  left: calc(52.5% + 0px);
-  top: 48px;
-  bottom: 48px;
-}
-
-.tool--flip::after {
-  left: calc(47.5% - 0px);
 }
 
 .tool__text h2 {
@@ -4601,14 +4570,6 @@ html {
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
 }
 
-.tool::after {
-  left: calc(57.5% + 0px);
-}
-
-.tool--flip::after {
-  left: calc(42.5% - 0px);
-}
-
 /* Sized by width (not transform) so each row grows with its laptop. The
    screen's inner edge stays beside the words; the drawing runs out past
    the page edge. */
@@ -4652,10 +4613,6 @@ html {
 
 .tool__text {
   position: relative;
-  z-index: 1;
-}
-
-.tool::after {
   z-index: 1;
 }
 
@@ -4745,9 +4702,6 @@ html {
   .tool,
   .tool--flip {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .tool::after {
-    display: none;
   }
   .tool--flip .device {
     order: 0;

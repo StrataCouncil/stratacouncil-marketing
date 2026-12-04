@@ -19,7 +19,7 @@ export const metadata: Metadata = {
  * meetings in Meeting Mode are free; Stratasphere is the paid product (the
  * assistant, search across the records, AI drafting, and AGMs and SGMs
  * once they're built).
- * Prices (2026-11-12): $30 a month plus $3 a lot, or $25 plus $2.50 on a
+ * Prices (2026-12-04): $60 a month plus $6 a lot, or $50 plus $5 on a
  * 12-month commitment, billed monthly; management companies talk to us.
  *
  * Copy rules: outcomes, not features; nothing about learning from other
@@ -128,9 +128,9 @@ const pricingFaqs: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         <p>
-          Monthly, to the strata corporation, by card or pre-authorized debit. Monthly is $30 per strata plus $3 per
-          strata lot, so a 45-lot strata pays $165 a month. Yearly is $25 plus $2.50 per lot on a 12-month commitment,
-          still billed monthly, so the same strata pays $137.50 a month.
+          Monthly, to the strata corporation, by card or pre-authorized debit. Monthly is $60 per strata plus $6 per
+          strata lot, so a 45-lot strata pays $330 a month. Yearly is $50 plus $5 per lot on a 12-month commitment,
+          still billed monthly, so the same strata pays $275 a month.
         </p>
         <p>Prices are in Canadian dollars, plus GST.</p>
       </>
@@ -141,8 +141,8 @@ const pricingFaqs: { q: string; a: React.ReactNode }[] = [
     a: (
       <p>
         Spending that isn&rsquo;t in the budget is limited by your bylaws and the Strata Property Act. If your limit is
-        $2,000, a full year of the Yearly plan stays under it, GST included, for stratas of up to 53 lots (Monthly: up
-        to 42). Check your own bylaws, or add it to the next budget.
+        $2,000, a full year of the Yearly plan stays under it, GST included, for stratas of up to 21 lots (Monthly: up
+        to 16). Check your own bylaws, or add it to the next budget.
       </p>
     ),
   },

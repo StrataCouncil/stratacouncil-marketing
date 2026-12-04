@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 /**
- * Pricing (2026-11-12): three plans and a comparison table, after the app's
+ * Pricing (2026-11-12; prices from 2026-12-04): three plans and a comparison table, after the app's
  * lib/stripe/prices.ts and docs/learn-decide-remember.md §4.
  *
  * Free: Learn, council and committee meetings, and record storage; nothing
@@ -20,8 +20,9 @@ import { useState } from "react";
 type Interval = "monthly" | "yearly";
 
 const RATES: Record<Interval, { base: number; perLot: number }> = {
-  monthly: { base: 30, perLot: 3 },
-  yearly: { base: 25, perLot: 2.5 },
+  // 2026-12-04 (was $30 + $3 and $25 + $2.50). Keep in step with the app's lib/stripe/prices.ts.
+  monthly: { base: 60, perLot: 6 },
+  yearly: { base: 50, perLot: 5 },
 };
 
 /** The typical strata, for the worked example under the price. */
